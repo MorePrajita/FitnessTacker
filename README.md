@@ -3,9 +3,10 @@
 Log meals and workouts, track weight and BMI, and get weekly insights from your own data.
 A full-stack app built with **React + TypeScript**, **Node/Express** and **MongoDB**.
 
-**Live demo:** https://YOUR-FRONTEND-URL &nbsp;|&nbsp; **Demo login:** `demo@fittrack.app` / `Demo@12345`
-<!-- TODO: replace YOUR-FRONTEND-URL with your Vercel link after deploying (see docs/DEPLOYMENT.md). -->
-
+# Live Demo
+- **Frontend:** https://fitness-tacker.vercel.app
+- **Backend API:** https://fitnesstacker.onrender.com
+- **Note:** Hosted on Render's free tier—first request after inactivity may take ~50s to wake up.
 > The first load after a quiet period can take up to a minute, because the free hosting tier puts the server to sleep.
 
 <p align="center">
